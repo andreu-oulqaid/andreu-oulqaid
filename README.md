@@ -22,6 +22,11 @@ Bachelor's Thesis exploring biologically inspired neural architectures.
 
 ### Transformer From Scratch
 Implementation of the Transformer architecture layer by layer.
+
+### Self-hosted WebApp + CMS + Deployment + Integrations
+Production-ready self-hosted Astro stack featuring DecapCMS, Docker, GitHub Actions, OAuth authentication, lead capture and deployment automation.
+
+
 <!--
 
 ### Distributed Banking System
